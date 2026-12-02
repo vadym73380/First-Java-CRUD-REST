@@ -16,7 +16,7 @@ Spring Boot CRUD application that manages **customers** and exposes them through
 Requirements: JDK 17 or newer, Maven 3.9+ (or IntelliJ IDEA, which has Maven built in).
 
 ```bash
-git clone https://github.com/USERNAME/First-Java-CRUD-REST.git
+git clone https://github.com/vadym73380/First-Java-CRUD-REST.git
 cd First-Java-CRUD-REST
 mvn spring-boot:run
 ```
